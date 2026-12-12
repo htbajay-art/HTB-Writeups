@@ -1,8 +1,8 @@
 # 🔐 Hack The Box – Writeups
 
-Welcome to my Hack The Box (HTB) Writeups repository!
+Welcome to my **Hack The Box (HTB) Writeups Repository!**
 
-This repository contains my hands-on cybersecurity learning journey, documenting machines I solve on Hack The Box, including enumeration, exploitation, privilege escalation, tools used, and key learnings.
+This repository documents my hands-on cybersecurity learning journey through Hack The Box machines. It includes enumeration, exploitation, privilege escalation, tools used, screenshots, and key learnings from each challenge.
 
 ## 👨‍💻 About Me
 
@@ -30,7 +30,11 @@ HackTheBox-Writeups/
     │   ├── README.md
     │   └── screenshots/
     │
-    └── Fawn/
+    ├── Fawn/
+    │   ├── README.md
+    │   └── screenshots/
+    │
+    └── Redeemer/
         ├── README.md
         └── screenshots/
 ```
@@ -41,6 +45,7 @@ HackTheBox-Writeups/
 |---|---|---|---|
 | Meow | Very Easy | Telnet | ✅ Pwned |
 | Fawn | Very Easy | FTP | ✅ Pwned |
+| Redeemer | Very Easy | Redis | ✅ Pwned |
 
 ## 🛠️ Tools & Technologies
 
@@ -49,20 +54,22 @@ HackTheBox-Writeups/
 - OpenVPN
 - Telnet
 - FTP
+- Redis CLI
 - Linux Commands
 
-## 📚 What I Learn
+## 📚 Key Learnings
 
 - Network scanning and enumeration
-- Identifying open ports and services
+- Identifying open ports and running services
 - Understanding common vulnerabilities
+- FTP, Telnet, and Redis service enumeration
 - Exploitation techniques
 - Linux command-line operations
 - Basic penetration testing methodology
 
 ## ⚠️ Disclaimer
 
-All writeups in this repository are created for educational purposes and ethical cybersecurity learning.
+All writeups in this repository are created strictly for educational purposes and ethical cybersecurity learning.
 
 All practical testing is performed in authorized environments such as Hack The Box.
 
@@ -75,4 +82,4 @@ All practical testing is performed in authorized environments such as Hack The B
 
 ⭐ Thanks for visiting my repository!
 
-*Learning | Practicing | Exploring Cybersecurity* 🔐
+**Learning | Practicing | Exploring Cybersecurity** 🔐
