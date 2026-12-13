@@ -2,7 +2,7 @@
 
 Welcome to my **Hack The Box (HTB) Writeups Repository!**
 
-This repository documents my hands-on cybersecurity learning journey through Hack The Box machines. It includes enumeration, exploitation, privilege escalation, tools used, screenshots, and key learnings from each challenge.
+This repository documents my hands-on cybersecurity learning journey through Hack The Box machines. It includes enumeration, exploitation, tools used, screenshots, flags, and key learnings from each challenge.
 
 ## 👨‍💻 About Me
 
@@ -34,6 +34,10 @@ HackTheBox-Writeups/
     │   ├── README.md
     │   └── screenshots/
     │
+    ├── Dancing/
+    │   ├── README.md
+    │   └── screenshots/
+    │
     └── Redeemer/
         ├── README.md
         └── screenshots/
@@ -45,27 +49,40 @@ HackTheBox-Writeups/
 |---|---|---|---|
 | Meow | Very Easy | Telnet | ✅ Pwned |
 | Fawn | Very Easy | FTP | ✅ Pwned |
+| Dancing | Very Easy | SMB | ✅ Pwned |
 | Redeemer | Very Easy | Redis | ✅ Pwned |
+
+## 📖 Machine Writeups
+
+| Machine | Writeup |
+|---|---|
+| Meow | [View Writeup](Starting-Point/Meow/README.md) |
+| Fawn | [View Writeup](Starting-Point/Fawn/README.md) |
+| Dancing | [View Writeup](Starting-Point/Dancing/README.md) |
+| Redeemer | [View Writeup](Starting-Point/Redeemer/README.md) |
 
 ## 🛠️ Tools & Technologies
 
-- Kali Linux
-- Nmap
-- OpenVPN
-- Telnet
-- FTP
-- Redis CLI
-- Linux Commands
+- **Operating System:** Kali Linux
+- **Network Scanning:** Nmap
+- **VPN:** OpenVPN
+- **Remote Access:** Telnet
+- **File Transfer:** FTP
+- **File Sharing:** SMBClient
+- **Database:** Redis CLI
+- **Other:** Linux Commands
 
 ## 📚 Key Learnings
 
 - Network scanning and enumeration
 - Identifying open ports and running services
 - Understanding common vulnerabilities
-- FTP, Telnet, and Redis service enumeration
-- Exploitation techniques
+- Telnet, FTP, SMB, and Redis service enumeration
+- Anonymous authentication and misconfigured services
+- File access and transfer techniques
+- Basic exploitation techniques
 - Linux command-line operations
-- Basic penetration testing methodology
+- Practical penetration testing methodology
 
 ## ⚠️ Disclaimer
 
