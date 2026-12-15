@@ -2,7 +2,7 @@
 
 Welcome to my **Hack The Box (HTB) Writeups Repository!**
 
-This repository documents my hands-on cybersecurity learning journey through Hack The Box machines. It includes enumeration, exploitation, tools used, screenshots, flags, and key learnings from each challenge.
+This repository documents my hands-on cybersecurity learning journey through Hack The Box machines. It includes enumeration, exploitation, tools used, flags, and key learnings from each challenge.
 
 ---
 
@@ -19,21 +19,24 @@ I am passionate about cybersecurity, ethical hacking, penetration testing, and l
 
 - Hack The Box
 - Kali Linux
-- TryHackMe (Coming Soon)
+- TryHackMe *(Coming Soon)*
 
 ---
 
 ## 🏆 Completed Machines
 
-| Machine | Difficulty | Category | Status |
-|---|---|---|---|
-| Meow | Very Easy | Telnet | ✅ Pwned |
-| Fawn | Very Easy | FTP | ✅ Pwned |
-| Dancing | Very Easy | SMB | ✅ Pwned |
-| Redeemer | Very Easy | Redis | ✅ Pwned |
-| Appointment | Very Easy | SQL Injection | ✅ Pwned |
+| # | Machine | Difficulty | Category | Status |
+|---|---|---|---|---|
+| 01 | Meow | Very Easy | Telnet | ✅ Pwned |
+| 02 | Fawn | Very Easy | FTP | ✅ Pwned |
+| 03 | Dancing | Very Easy | SMB | ✅ Pwned |
+| 04 | Redeemer | Very Easy | Redis | ✅ Pwned |
+| 05 | Appointment | Very Easy | SQL Injection | ✅ Pwned |
+| 06 | Sequel | Very Easy | MySQL | ✅ Pwned |
+| 07 | Three | Very Easy | Web / AWS S3 | ✅ Pwned |
+| 08 | Crocodile | Very Easy | FTP / Web | ✅ Pwned |
 
-**Total Completed: 5 Machines**
+**Total Completed: 8 Machines**
 
 ---
 
@@ -46,38 +49,9 @@ I am passionate about cybersecurity, ethical hacking, penetration testing, and l
 | Dancing | [View Writeup](Starting-Point/Dancing/README.md) |
 | Redeemer | [View Writeup](Starting-Point/Redeemer/README.md) |
 | Appointment | [View Writeup](Starting-Point/Appointment/README.md) |
-
----
-
-## 📂 Repository Structure
-
-```text
-HackTheBox-Writeups/
-│
-├── README.md
-│
-└── Starting-Point/
-    │
-    ├── Meow/
-    │   ├── README.md
-    │   └── screenshots/
-    │
-    ├── Fawn/
-    │   ├── README.md
-    │   └── screenshots/
-    │
-    ├── Dancing/
-    │   ├── README.md
-    │   └── screenshots/
-    │
-    ├── Redeemer/
-    │   ├── README.md
-    │   └── screenshots/
-    │
-    └── Appointment/
-        ├── README.md
-        └── screenshots/
-```
+| Sequel | [View Writeup](Starting-Point/Sequel/README.md) |
+| Three | [View Writeup](Starting-Point/Three/README.md) |
+| Crocodile | [View Writeup](Starting-Point/Crocodile/README.md) |
 
 ---
 
@@ -91,9 +65,11 @@ HackTheBox-Writeups/
 | Remote Access | Telnet |
 | File Transfer | FTP |
 | File Sharing | SMBClient |
-| Database Enumeration | Redis CLI |
+| Database Enumeration | Redis CLI, MySQL |
 | Web Application Testing | Firefox, SQL Injection |
-| Other | Linux Commands |
+| Cloud Storage | AWS CLI, S3 |
+| Shell & Scripting | Bash, Linux Commands |
+| Other | Netcat, cURL |
 
 ---
 
@@ -101,16 +77,54 @@ HackTheBox-Writeups/
 
 Through these hands-on challenges, I have gained practical experience in:
 
-- Network scanning and enumeration.
+- Network scanning and service enumeration.
 - Identifying open ports and running services.
-- Understanding common vulnerabilities.
-- Telnet, FTP, SMB, and Redis service enumeration.
+- Understanding common vulnerabilities and misconfigurations.
+- Telnet, FTP, SMB, Redis, and MySQL enumeration.
 - Anonymous authentication and misconfigured services.
-- File access and transfer techniques.
 - SQL Injection and authentication bypass.
-- Basic exploitation techniques.
+- Cloud storage enumeration and AWS S3 interaction.
+- FTP enumeration and credential discovery.
+- File access and transfer techniques.
+- Basic exploitation and shell interaction.
 - Linux command-line operations.
 - Practical penetration testing methodology.
+
+---
+
+## 📂 Repository Structure
+
+```text
+HackTheBox-Writeups/
+│
+├── README.md
+│
+└── Starting-Point/
+    │
+    ├── Meow/
+    │   └── README.md
+    │
+    ├── Fawn/
+    │   └── README.md
+    │
+    ├── Dancing/
+    │   └── README.md
+    │
+    ├── Redeemer/
+    │   └── README.md
+    │
+    ├── Appointment/
+    │   └── README.md
+    │
+    ├── Sequel/
+    │   └── README.md
+    │
+    ├── Three/
+    │   └── README.md
+    │
+    └── Crocodile/
+        └── README.md
+```
 
 ---
 
