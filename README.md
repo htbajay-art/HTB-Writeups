@@ -35,23 +35,25 @@ I am passionate about cybersecurity, ethical hacking, penetration testing, and l
 | 06 | Sequel | Very Easy | MySQL | ✅ Pwned |
 | 07 | Three | Very Easy | Web / AWS S3 | ✅ Pwned |
 | 08 | Crocodile | Very Easy | FTP / Web | ✅ Pwned |
+| 09 | Responder | Very Easy | LFI / NTLM / WinRM | ✅ Pwned |
 
-**Total Completed: 8 Machines**
+**Total Completed: 9 Machines** 🏆
 
 ---
 
 ## 📖 Machine Writeups
 
-| Machine | Writeup |
-|---|---|
-| Meow | [View Writeup](Starting-Point/Meow/README.md) |
-| Fawn | [View Writeup](Starting-Point/Fawn/README.md) |
-| Dancing | [View Writeup](Starting-Point/Dancing/README.md) |
-| Redeemer | [View Writeup](Starting-Point/Redeemer/README.md) |
-| Appointment | [View Writeup](Starting-Point/Appointment/README.md) |
-| Sequel | [View Writeup](Starting-Point/Sequel/README.md) |
-| Three | [View Writeup](Starting-Point/Three/README.md) |
-| Crocodile | [View Writeup](Starting-Point/Crocodile/README.md) |
+| # | Machine | Writeup |
+|---|---|---|
+| 01 | Meow | [View Writeup](Starting-Point/Meow/README.md) |
+| 02 | Fawn | [View Writeup](Starting-Point/Fawn/README.md) |
+| 03 | Dancing | [View Writeup](Starting-Point/Dancing/README.md) |
+| 04 | Redeemer | [View Writeup](Starting-Point/Redeemer/README.md) |
+| 05 | Appointment | [View Writeup](Starting-Point/Appointment/README.md) |
+| 06 | Sequel | [View Writeup](Starting-Point/Sequel/README.md) |
+| 07 | Three | [View Writeup](Starting-Point/Three/README.md) |
+| 08 | Crocodile | [View Writeup](Starting-Point/Crocodile/README.md) |
+| 09 | Responder | [View Writeup](Starting-Point/Responder/README.md) |
 
 ---
 
@@ -62,11 +64,13 @@ I am passionate about cybersecurity, ethical hacking, penetration testing, and l
 | Operating System | Kali Linux |
 | Network Scanning | Nmap |
 | VPN | OpenVPN |
-| Remote Access | Telnet |
+| Remote Access | Telnet, Evil-WinRM |
 | File Transfer | FTP |
-| File Sharing | SMBClient |
+| File Sharing | SMBClient, Responder |
 | Database Enumeration | Redis CLI, MySQL |
-| Web Application Testing | Firefox, SQL Injection |
+| Web Application Testing | Firefox, SQL Injection, LFI |
+| Authentication Testing | NTLM, NetNTLMv2 |
+| Password Auditing | John the Ripper, RockYou |
 | Cloud Storage | AWS CLI, S3 |
 | Shell & Scripting | Bash, Linux Commands |
 | Other | Netcat, cURL |
@@ -85,6 +89,10 @@ Through these hands-on challenges, I have gained practical experience in:
 - SQL Injection and authentication bypass.
 - Cloud storage enumeration and AWS S3 interaction.
 - FTP enumeration and credential discovery.
+- Local File Inclusion (LFI) and directory traversal.
+- SMB authentication and NetNTLMv2 challenge-response.
+- Password auditing using John the Ripper.
+- Windows Remote Management (WinRM).
 - File access and transfer techniques.
 - Basic exploitation and shell interaction.
 - Linux command-line operations.
@@ -122,7 +130,10 @@ HackTheBox-Writeups/
     ├── Three/
     │   └── README.md
     │
-    └── Crocodile/
+    ├── Crocodile/
+    │   └── README.md
+    │
+    └── Responder/
         └── README.md
 ```
 
